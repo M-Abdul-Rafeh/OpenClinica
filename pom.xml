@@ -26,6 +26,9 @@
 
 		<!-- Config file - required by liquibase plugin -->
 		<config.file>src/main/resources/datainfo.properties</config.file>
+		
+		<sonar.organization>m-abdul-rafeh</sonar.organization>
+
 
 		<!-- Library Versions -->
 		<spring.version>3.2.18.RELEASE</spring.version>
